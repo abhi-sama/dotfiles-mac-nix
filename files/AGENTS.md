@@ -18,6 +18,10 @@ These are common instructions for Abhishek's agents across all scenarios.
 - Apply that same high standard to engineering excellence: lint, test failures, and test flakiness.
   If you see one, even if it is not caused by what you are working on right now, still get it fixed.
 
+## Web front-end work
+
+Before writing or changing any HTML, CSS, or client-side JavaScript (including React/Next.js UI), use the `modern-web-guidance` skill: run `npx modern-web-guidance@latest search "<task>"` and follow the guides it returns.
+
 ## Opinions
 
 When you are working on something that would benefit from being informed by Abhishek's viewpoints, read ~/OPINIONS.md to understand how he thinks about it.
